@@ -1,6 +1,11 @@
 # Gale Harbor
 
-A seaplane, a sunset archipelago, and the mail won't wait.
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/line-gram/gale-harbor/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/line-gram/gale-harbor/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+
+A seaplane, a sunset archipelago, and the mail won't wait. Entered in
+[make.fun's best flight game bounty](https://make.fun/bounty/best-flight-game-20261220-1200).
 
 Gale Harbor is a complete flight game in plain canvas JavaScript — no engine,
 no build step, no network. You fly a cream-and-ember floatplane over a seeded
